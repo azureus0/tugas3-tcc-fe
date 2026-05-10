@@ -1,0 +1,199 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #202124;
+  color: #e8eaed;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 14px;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #202124;
+  border-bottom: 1px solid #3c3f43;
+  padding: 14px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 500;
+  color: #e8eaed;
+  letter-spacing: 0.3px;
+}
+
+.container {
+  max-width: 720px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.form-card {
+  background-color: #2d2e30;
+  border: 1px solid #3c3f43;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 32px;
+}
+
+.form-card input[type="text"],
+.form-card textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e8eaed;
+  font-family: inherit;
+  font-size: 14px;
+  resize: none;
+  display: block;
+}
+
+.form-card input[type="text"] {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #3c3f43;
+}
+
+.form-card input::placeholder,
+.form-card textarea::placeholder {
+  color: #9aa0a6;
+}
+
+.form-card textarea {
+  margin-top: 8px;
+  min-height: 60px;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+#btn-simpan {
+  background-color: transparent;
+  color: #8ab4f8;
+  border: 1px solid #3c3f43;
+}
+
+#btn-simpan:hover {
+  background-color: #3c3f43;
+}
+
+button.batal {
+  background-color: transparent;
+  color: #9aa0a6;
+}
+
+button.batal:hover {
+  background-color: #3c3f43;
+}
+
+.section-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #9aa0a6;
+  margin-bottom: 12px;
+}
+
+#notes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.note-card {
+  background-color: #2d2e30;
+  border: 1px solid #3c3f43;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: box-shadow 0.15s;
+}
+
+.note-card:hover {
+  box-shadow: 0 0 0 1px #5f6368;
+}
+
+.note-card h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #e8eaed;
+}
+
+.note-card p {
+  font-size: 13px;
+  color: #bdc1c6;
+  white-space: pre-wrap;
+  flex: 1;
+}
+
+.note-meta {
+  font-size: 11px;
+  color: #5f6368;
+}
+
+.note-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.btn-edit,
+.btn-hapus {
+  padding: 5px 12px;
+  font-size: 12px;
+  border-radius: 4px;
+  border: 1px solid #3c3f43;
+  background: transparent;
+  color: #9aa0a6;
+}
+
+.btn-edit:hover {
+  color: #8ab4f8;
+  border-color: #8ab4f8;
+}
+
+.btn-hapus:hover {
+  color: #f28b82;
+  border-color: #f28b82;
+}
+
+.loading,
+.kosong {
+  color: #5f6368;
+  font-size: 13px;
+  text-align: center;
+  padding: 40px 0;
+  grid-column: 1 / -1;
+}
+
+.message-error {
+  color: #f28b82;
+  font-size: 13px;
+  margin: -4px 0 12px;
+}
