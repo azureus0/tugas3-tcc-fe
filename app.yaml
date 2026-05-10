@@ -1,5 +1,5 @@
 runtime: nodejs20
-service: default
+service: fe-170
 
 env_variables:
   NODE_ENV: production
